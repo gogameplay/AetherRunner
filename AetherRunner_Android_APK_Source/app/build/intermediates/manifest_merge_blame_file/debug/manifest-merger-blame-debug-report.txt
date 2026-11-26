@@ -1,0 +1,50 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.aetherrunner.game"
+4    android:versionCode="5"
+5    android:versionName="5.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:5:22-64
+12
+13    <application
+13-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:7:5-22:19
+14        android:allowBackup="true"
+14-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:8:9-35
+15        android:debuggable="true"
+16        android:extractNativeLibs="false"
+17        android:label="Aether Runner"
+17-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:9:9-38
+18        android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
+18-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:11:9-67
+19        android:usesCleartextTraffic="true" >
+19-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:10:9-44
+20        <activity
+20-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:12:9-21:20
+21            android:name="com.aetherrunner.game.MainActivity"
+21-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:13:13-41
+22            android:configChanges="orientation|screenSize|keyboardHidden"
+22-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:14:13-74
+23            android:exported="true"
+23-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:15:13-36
+24            android:screenOrientation="fullUser" >
+24-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:16:13-49
+25            <intent-filter>
+25-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:17:13-20:29
+26                <action android:name="android.intent.action.MAIN" />
+26-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:18:17-69
+26-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:18:25-66
+27
+28                <category android:name="android.intent.category.LAUNCHER" />
+28-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:19:17-77
+28-->C:\Users\owner\Desktop\AetherRunner_Android_APK_Source-v5\app\src\main\AndroidManifest.xml:19:27-74
+29            </intent-filter>
+30        </activity>
+31    </application>
+32
+33</manifest>
