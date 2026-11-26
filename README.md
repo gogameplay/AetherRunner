@@ -32,11 +32,11 @@
 
 ## 🚀 Quick Start
 
-1. **Clone or Download:** Download `index.html` directly or clone this repository:
+1. **Clone or Download:** Download `aether_runner_2d_platformer.html` directly or clone this repository:
    ```bash
    git clone https://github.com/your-username/aether-runner.git
    ```
-2. **Launch:** Open `index.html` in any modern desktop or mobile web browser. No build tools, local server, or external dependencies are required.
+2. **Launch:** Open `aether_runner_2d_platformer.html` in any modern desktop or mobile web browser. No build tools, local server, or external dependencies are required.
 
 ---
 
