@@ -1,58 +1,56 @@
-# Installing and Configuring Git on Kali Linux
+# 🌌 Aether Runner
 
-A quick reference guide to installing, verifying, and configuring Git on Kali Linux using the APT package manager.
+**Aether Runner** is a fast-paced, single-file 2D precision platformer built with HTML5 Canvas, vanilla JavaScript, and Tailwind CSS. Navigate **1,200 unique levels** across three difficulty modes, master tight aerial movement, and carry your progress anywhere using the built-in portable Save Code system.
 
-## Prerequisites
+---
 
-- A running instance of Kali Linux
-- Terminal access with `sudo` privileges
-- An active internet connection
+## ✨ Features
 
-## 1. Update Package Lists and Install Git
+- **1,200 Levels Across 3 Difficulties:** Play through **400 stages** each in **Easy**, **Normal**, and **Hard** modes, organized into 8 distinct themed chapters (*Sky Sanctuary* through *Aether Core*).
+- **Fluid Movement & Platforming Mechanics:** Chain together double jumps, wall slides, wall kicks, and spring-loaded bounce pads.
+- **Dynamic Obstacles & Stage Archetypes:**
+  - Moving horizontal and vertical elevator platforms
+  - Shattering glass blocks (Stages 301–400)
+  - Rhythmic laser gates & spike traps
+  - Anti-gravity inversion zones, high-energy bumpers, and paired teleportation portals
+- **Portable Save Code System (`AETHER-...`):** Export and import your unlocked stages, completed levels, and collected Aether Gems anytime without needing an account or backend database.
+- **Desktop & Mobile Ready:** Full keyboard support plus a toggleable multi-touch on-screen control pad with live double-jump charge indicators.
+- **Zero-Dependency Retro Audio:** Built-in Web Audio API synthesizer for jump, gem, portal, checkpoint, and victory sound effects.
 
-Most standard Kali Linux installations include Git by default. Running the commands below ensures you have the latest available version installed.
+---
 
-Open your terminal (`Ctrl + Alt + T`) and run:
+## 🎮 Controls
 
-```bash
-sudo apt update
-sudo apt install git -y
-```
+| Action | Keyboard | Mobile / Touch |
+| :--- | :--- | :--- |
+| **Move Left / Right** | `A` / `D` or `◀` / `▶` | On-screen `◀` / `▶` buttons |
+| **Jump / Double Jump / Wall Kick** | `W`, `▲`, or `Space` | On-screen `JUMP` button |
+| **Restart Stage** | `R` | On-screen `↻` button |
+| **Save & Pause Menu** | `Esc` | Top HUD `Save / Menu` button |
 
-> **Optional:** To install all Git subpackages and graphical tools (such as `gitk` and `git-gui`), install the meta-package instead:
-> ```bash
-> sudo apt install git-all -y
-> ```
+---
 
-## 2. Verify the Installation
+## 🚀 Quick Start
 
-Confirm that Git is properly installed by checking its version:
+1. **Clone or Download:** Download `index.html` directly or clone this repository:
+   ```bash
+   git clone https://github.com/your-username/aether-runner.git
+   ```
+2. **Launch:** Open `index.html` in any modern desktop or mobile web browser. No build tools, local server, or external dependencies are required.
 
-```bash
-git --version
-```
+---
 
-## 3. Initial Configuration
+## 💾 How the Save Code System Works
 
-Set your global username and email address so your commits are properly attributed:
+Because **Aether Runner** runs completely self-contained in a single HTML file, your progress is serialized into a compact, copy-pasteable `AETHER-...` string:
+1. Click **Save / Menu** in the top-right HUD (or press `Esc`) during gameplay.
+2. Click **Copy Save Code** to copy your progress string to your clipboard.
+3. Next time you open the game, paste your code into the startup prompt and click **Load Save & Continue**.
 
-```bash
-git config --global user.name "Your Name"
-git config --global user.email "you@example.com"
-```
+---
 
-Verify your configuration settings:
+## 🛠️ Tech Stack
 
-```bash
-git config --list
-```
-
-## 4. Basic Usage Quick Reference
-
-| Action | Command |
-| :--- | :--- |
-| Clone a repository | `git clone <repository-url>` |
-| Check repository status | `git status` |
-| Stage all changes | `git add .` |
-| Commit staged changes | `git commit -m "Your commit message"` |
-| Push changes to remote | `git push origin mai
+- **Rendering & Physics:** HTML5 `<canvas>` & custom 2D AABB/platform physics engine
+- **UI & Styling:** Tailwind CSS (via CDN) & custom glassmorphism panels
+- **Audio:** Web Audio API procedural sound synthesizer
